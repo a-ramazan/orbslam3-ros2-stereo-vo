@@ -1,0 +1,36 @@
+# Local environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ROS / colcon build outputs
+orbslam3_ros2_ws/build/
+orbslam3_ros2_ws/install/
+orbslam3_ros2_ws/log/
+
+# Runtime outputs
+orbslam3_ros2_ws/trajectory_tum.txt
+orbslam3_ros2_ws/keyframe_trajectory.txt
+orbslam3_ros2_ws/*.pdf
+orbslam3_ros2_ws/*.png
+
+# Large local assets and datasets
+ORBvoc.txt
+orbslam3_ros2_ws/src/ros2_orb_slam3/ORBvoc.txt
+kitti_official/
+kitti_00/*
+!kitti_00/.gitkeep
+*.zip
+
+# Local helper artifacts
+1.py
+test.py
+123.txt
+orbslam3_ros2_ws/src/ros2_orb_slam3/.git.embedded-backup/

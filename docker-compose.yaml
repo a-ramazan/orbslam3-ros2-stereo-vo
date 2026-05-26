@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  slam:
+    build: .
+    image: slam-ros2:latest
+    container_name: slam-container
+    volumes:
+      - .:/workspace:rw
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    environment:
+      - DISPLAY=host.docker.internal:0
+    entrypoint: ["/bin/bash", "/workspace/entrypoint.sh"]
+    command: ["bash"]
